@@ -8,6 +8,3 @@
 [submodule "rtemis"]
 	path = rtemis
 	url = https://github.com/rtemis-org/rtemis
-[submodule "rtemisalpha"]
-	path = rtemisalpha
-	url = https://github.com/rtemis-org/rtemis-legacy
